@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>
+<h1>আর্ত-সন্ধান ব্লাড ফাউন্ডেশন</h1>
+<h3>দুনিয়াতে করা ভালো কাজগুলোই</h3>
+<h3>আপনার আখিরাতকে সাজিয়ে দিবে</h3>
+</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Hind Siliguri', sans-serif;
+}
+
+body{
+    background:#f9f9f9;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#8b0000,#b30000);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header img{
+    width:140px;
+    margin-bottom:20px;
+}
+
+header h1{
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:22px;
+    font-weight:600;
+    margin-bottom:25px;
+}
+
+.btn{
+    padding:12px 25px;
+    margin:10px;
+    border:none;
+    cursor:pointer;
+    font-size:16px;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn-primary{
+    background:white;
+    color:#b30000;
+}
+
+.btn-primary:hover{
+    background:#ffe5e5;
+}
+
+.btn-outline{
+    background:transparent;
+    border:2px solid white;
+    color:white;
+}
+
+.btn-outline:hover{
+    background:white;
+    color:#b30000;
+}
+
+section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+section h2{
+    font-size:30px;
+    margin-bottom:20px;
+    color:#8b0000;
+}
+
+.about{
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.form-container{
+    max-width:500px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.form-container input, .form-container select{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:8px;
+    border:1px solid #ddd;
+}
+
+footer{
+    background:#8b0000;
+    color:white;
+    text-align:center;
+    padding:25px 15px;
+}
+
+footer p{
+    margin:8px 0;
+}
+</style>
+</head>
+<body>
+
+<header>
+<img src="logo.png" alt="Foundation Logo">
+<h1>আর্ত-সন্ধান ব্লাড ফাউন্ডেশন</h1>
+<p>মানবতার টানে, ভয় নেই রক্তদানে</p>
+<button class="btn btn-primary">রক্ত প্রয়োজন</button>
+<button class="btn btn-outline">ডোনার হোন</button>
+</header>
+
+<section>
+<h2>আমাদের সম্পর্কে</h2>
+<div class="about">
+<p style="color:red">
+আর্ত-সন্ধান ব্লাড ফাউন্ডেশন একটি স্বেচ্ছাসেবী মানবিক সংগঠন।
+</p>
+আমরা জরুরি রক্ত সংগ্রহ ও সরবরাহে কাজ করি।
+আমাদের লক্ষ্য -- একজন মানুষের জীবন বাঁচাতে দ্রুত রক্তের ব্যবস্থা করা।
+</br>
+</div>
+</section>
+<section>
+<h2>কমিটির সদস্যবৃন্দ</h2>
+
+<div class="committee-box">
+
+<button class="year-btn" onclick="toggleCommittee('c2026')">
+২০২৬ সালের কমিটি দেখুন
+</button>
+
+<div id="c2026" class="committee-content">
+<h3>প্রতিষ্ঠাতা</h3>
+<p><strong>মোঃ বশির উদ্দিন আশিন</strong></p>
+
+<h3>২০২৬ সালের কমিটি সদস্য</h3>
+
+<ul>Style="list-style-type:disc"
+<li>সভাপতি: আবির আহমেদ সিরাজ (O+)</li>
+<ul>Style="list-style-type:disc"
+<li>সহ-সভাপতি: আশিকুর সিকদার (A+)</li>
+<li>সহ-সভাপতি: সিকদার মোহাম্মদ জায়েদ (O+)</li>
+<li>সহ-সভাপতি: রিমেল আহমেদ (O+)</li>
+</ul>
+<li>সাধারণ সম্পাদক: সোহেল সিকদার (A+)</li>
+<ul>Style="list-style-type:disc"
+<li>সহ-সাধারণ সম্পাদক: সাদিক ইসলাম</li>
+<li>সহ-সাধারণ সম্পাদক: মোহাম্মদ মোমিন</li>
+<li>সহ-সাধারণ সম্পাদক: রিমন ইসলাম</li>
+<li>সহ-সাধারণ সম্পাদক: খাইরুল ইসলাম</li>
+<li>সহ-সাধারণ সম্পাদক: মোঃ সোহাগ আহমেদ</li>
+</ul>
+<li>সাংগঠনিক সম্পাদক: শুয়াইব তাহসিন</li>
+<ul>Style="list-style-type:disc"
+<li>সহ-সাংগঠনিক সম্পাদক: স্বাধীন ইসলাম</li>
+</ul>
+<li>অর্থ বিষয়ক সম্পাদক: মোঃ শাকিল সিকদার</li>
+<li>দপ্তর সম্পাদক: মোমিন সিকদার</li>
+<li>সমাজকল্যাণ বিষয়ক সম্পাদক: মারুফ সিকদার</li>
+<li>প্রচার ও প্রকাশনা সম্পাদক: মোঃ রাহাদ হাসান</li>
+<li>তথ্য ও যোগাযোগ সম্পাদক: মোঃ রিফাত আহমেদ </li>
+</ul>
+
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>ডোনার রেজিস্ট্রেশন</h2>
+<div class="form-container">
+<form id="donorForm">
+<input type="text" id="name" placeholder="আপনার নাম" required>
+<select id="blood" required>
+<option value="">রক্তের গ্রুপ নির্বাচন করুন</option>
+<option>A+</option><option>A-</option>
+<option>B+</option><option>B-</option>
+<option>O+</option><option>O-</option>
+<option>AB+</option><option>AB-</option>
+</select>
+<input type="text" id="phone" placeholder="মোবাইল নম্বর" required>
+<input type="text" id="address" placeholder="ঠিকানা" required>
+<button class="btn btn-primary" type="submit">সাবমিট</button>
+</form>
+
+<script>
+document.getElementById("donorForm").addEventListener("submit", function(e){
+e.preventDefault();
+
+fetch("https://script.google.com/macros/s/AKfycbw8_H4eHNIyd-A7biBerobdpwDFnVP4VMMVqA1KQkCnOavr3SxfqUYZ_9PsAFNaGjRJ/exec", {
+method:"POST",
+body: JSON.stringify({
+name: document.getElementById("name").value,
+blood: document.getElementById("blood").value,
+phone: document.getElementById("phone").value,
+address: document.getElementById("address").value
+})
+})
+.then(res => alert("ধন্যবাদ ! আপনার তথ্য সংরক্ষিত হয়েছে।"))
+.catch(err => alert("সমস্যা হয়েছে ! আবার চেষ্টা করুন।"));
+
+});
+</script>
+<input type="text" placeholder="মোবাইল নম্বর" required>
+<input type="text" placeholder="ঠিকানা" required>
+<button class="btn btn-primary" type="submit">সাবমিট</button>
+</form>
+</div>
+</section>
+<section>
+<h2>রক্তের ডোনার খুঁজুন</h2>
+
+<select id="searchBlood">
+<option value="">রক্তের গ্রুপ নির্বাচন করুন</option>
+<option>A+</option><option>A-</option>
+<option>B+</option><option>B-</option>
+<option>O+</option><option>O-</option>
+<option>AB+</option><option>AB-</option>
+</select>
+
+<button class="btn btn-primary" onclick="searchDonor()">সার্চ করুন</button>
+
+<div id="result" style="margin-top:20px;"></div>
+</section>
+
+<script>
+function searchDonor(){
+fetch("https://script.google.com/macros/s/AKfycbw8_H4eHNIyd-A7biBerobdpwDFnVP4VMMVqA1KQkCnOavr3SxfqUYZ_9PsAFNaGjRJ/exec")
+.then(res => res.json())
+.then(data => {
+let blood = document.getElementById("searchBlood").value;
+let resultDiv = document.getElementById("result");
+resultDiv.innerHTML = "";
+
+let filtered = data.filter(row => row[1] === blood);
+
+if(filtered.length === 0){
+resultDiv.innerHTML = "<p>কোন ডোনার পাওয়া যায়নি।</p>";
+}else{
+filtered.forEach(row => {
+resultDiv.innerHTML += `
+<div style="background:white;padding:15px;margin:10px;border-radius:10px;box-shadow:0 5px 15px rgba(0,0,0,0.1)">
+<strong>নাম:</strong> ${row[0]} <br>
+<strong>রক্তের গ্রুপ:</strong> ${row[1]} <br>
+<strong>মোবাইল:</strong> ${row[2]} <br>
+<strong>ঠিকানা:</strong> ${row[3]}
+</div>
+`;
+});
+}
+});
+}
+</script>
+
+<section>
+<h2>যোগাযোগ করুন</h2>
+<p><strong>অফিসিয়াল নাম্বার:</strong> ০১৭৯৮৪৭০১১৩</p>
+<p><strong>লোকেশন:</strong> সখিপুর, টাংগাইল</p>
+</section>
+
+<footer>
+<p>© 2026 আর্ত-সন্ধান ব্লাড ফাউন্ডেশন</p>
+<p>মানবতার টানে, ভয় নেই রক্তদানে</p>
+</footer>
+
+</body>
+</html>
